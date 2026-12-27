@@ -2,14 +2,21 @@
   {
     "name": "CrackZ13",
     "rolle": "Inhaber",
-    "text": "Hat CRACKZ Studio ins Leben gerufen.",
+    "text": "Coding 24/7 on CrackZ Studio.",
     "discord": "",
     "bild": "team-logo.webp"
   },
   {
     "name": "xFaltix",
     "rolle": "CO.Inhaber",
-    "text": "War mit Dabei",
+    "text": "Coding 24/7 on CrackZ Studio",
+    "discord": "",
+    "bild": "team-logo.webp"
+  },
+    {
+    "name": "DerAus471",
+    "rolle": "Managment",
+    "text": "Media Team / Support",
     "discord": "",
     "bild": "team-logo.webp"
   }
